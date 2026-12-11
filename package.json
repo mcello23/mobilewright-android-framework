@@ -1,0 +1,48 @@
+{
+  "name": "mobilewright-android-framework",
+  "version": "1.0.0",
+  "description": "Production-grade cross-platform Android & iOS mobile E2E test automation framework built on Mobilewright 1.1.0, TypeScript, Screen Object Model, and Vitest headless CI contract tests.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:contract": "vitest run",
+    "test:contract:watch": "vitest",
+    "test:e2e": "mobilewright test",
+    "test:e2e:android": "mobilewright test --project android-emulator",
+    "test:e2e:ios": "mobilewright test --project ios-simulator",
+    "test:e2e:list": "mobilewright test --list",
+    "report": "mobilewright show-report",
+    "doctor": "mobilewright doctor",
+    "devices": "mobilewright devices",
+    "inspect": "mobilewright inspect",
+    "codegen": "mobilewright codegen"
+  },
+  "keywords": [
+    "mobilewright",
+    "android",
+    "ios",
+    "mobile-testing",
+    "e2e",
+    "qa-automation",
+    "sdet",
+    "screen-object-model",
+    "typescript",
+    "vitest"
+  ],
+  "author": "Marcelo Costa <https://github.com/mcello23>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mcello23/mobilewright-android-framework.git"
+  },
+  "devDependencies": {
+    "@mobilewright/test": "^1.1.0",
+    "@types/node": "^26.6.12",
+    "mobilewright": "^1.1.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
